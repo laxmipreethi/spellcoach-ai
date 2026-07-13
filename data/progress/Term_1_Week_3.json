@@ -1,0 +1,242 @@
+{
+    "schema_version": 1,
+    "term_details": "Term 1",
+    "week_details": "Week 3",
+    "total_words": 10,
+    "sessions": [
+        {
+            "session_id": "2026-07-10T10:00:00+00:00",
+            "started_at": "2026-07-10T10:00:00+00:00",
+            "completed_at": "2026-07-10T10:20:00+00:00",
+            "completed": true,
+            "word_results": {
+                "knowledge": {
+                    "word": "knowledge",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "environment": {
+                    "word": "environment",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 2
+                },
+                "responsibility": {
+                    "word": "responsibility",
+                    "attempts": 2,
+                    "hints_used": 1,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "necessary": {
+                    "word": "necessary",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "separate": {
+                    "word": "separate",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "rhythm": {
+                    "word": "rhythm",
+                    "attempts": 2,
+                    "hints_used": 1,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "government": {
+                    "word": "government",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "opportunity": {
+                    "word": "opportunity",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 2
+                },
+                "excellent": {
+                    "word": "excellent",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "language": {
+                    "word": "language",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                }
+            }
+        },
+        {
+            "session_id": "2026-07-12T16:00:00+00:00",
+            "started_at": "2026-07-12T16:00:00+00:00",
+            "completed_at": "2026-07-12T16:24:00+00:00",
+            "completed": true,
+            "word_results": {
+                "knowledge": {
+                    "word": "knowledge",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "environment": {
+                    "word": "environment",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "responsibility": {
+                    "word": "responsibility",
+                    "attempts": 3,
+                    "hints_used": 1,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "necessary": {
+                    "word": "necessary",
+                    "attempts": 3,
+                    "hints_used": 1,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "separate": {
+                    "word": "separate",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "rhythm": {
+                    "word": "rhythm",
+                    "attempts": 3,
+                    "hints_used": 1,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "government": {
+                    "word": "government",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "opportunity": {
+                    "word": "opportunity",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 2
+                },
+                "excellent": {
+                    "word": "excellent",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "language": {
+                    "word": "language",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                }
+            }
+        },
+        {
+            "session_id": "2026-07-13T03:05:03+00:00",
+            "started_at": "2026-07-13T03:05:03+00:00",
+            "completed_at": null,
+            "completed": false,
+            "word_results": {
+                "knowledge": {
+                    "word": "knowledge",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "environment": {
+                    "word": "environment",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "responsibility": {
+                    "word": "responsibility",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "necessary": {
+                    "word": "necessary",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "separate": {
+                    "word": "separate",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "rhythm": {
+                    "word": "rhythm",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "government": {
+                    "word": "government",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "opportunity": {
+                    "word": "opportunity",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "excellent": {
+                    "word": "excellent",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "language": {
+                    "word": "language",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                }
+            }
+        }
+    ]
+}

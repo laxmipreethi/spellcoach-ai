@@ -1,0 +1,164 @@
+{
+    "schema_version": 1,
+    "term_details": "Term 1",
+    "week_details": "Week 1",
+    "total_words": 10,
+    "sessions": [
+        {
+            "session_id": "2026-07-01T10:00:00+00:00",
+            "started_at": "2026-07-01T10:00:00+00:00",
+            "completed_at": "2026-07-01T10:25:00+00:00",
+            "completed": true,
+            "word_results": {
+                "apple": {
+                    "word": "apple",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "orange": {
+                    "word": "orange",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "friend": {
+                    "word": "friend",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "school": {
+                    "word": "school",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "because": {
+                    "word": "because",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "beautiful": {
+                    "word": "beautiful",
+                    "attempts": 3,
+                    "hints_used": 1,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 3
+                },
+                "different": {
+                    "word": "different",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "animal": {
+                    "word": "animal",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "little": {
+                    "word": "little",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "people": {
+                    "word": "people",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                }
+            }
+        },
+        {
+            "session_id": "2026-07-13T02:20:21+00:00",
+            "started_at": "2026-07-13T02:20:21+00:00",
+            "completed_at": null,
+            "completed": false,
+            "word_results": {
+                "apple": {
+                    "word": "apple",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "orange": {
+                    "word": "orange",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "friend": {
+                    "word": "friend",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "school": {
+                    "word": "school",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "because": {
+                    "word": "because",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "beautiful": {
+                    "word": "beautiful",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "different": {
+                    "word": "different",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "animal": {
+                    "word": "animal",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "little": {
+                    "word": "little",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "people": {
+                    "word": "people",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                }
+            }
+        }
+    ]
+}

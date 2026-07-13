@@ -1,0 +1,42 @@
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+.cursor/
+
+# Streamlit secrets (use secrets.toml.example)
+**/.streamlit/secrets.toml
+
+# Runtime / generated data (seed regenerates)
+prototype/data/*.json
+prototype/data/progress/*.json
+!prototype/data/.gitkeep
+!prototype/data/progress/.gitkeep
+
+# Uploads
+uploads/
+**/uploads/
+
+# Node (future)
+node_modules/

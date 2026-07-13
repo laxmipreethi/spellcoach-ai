@@ -1,0 +1,164 @@
+{
+    "schema_version": 1,
+    "term_details": "Term 1",
+    "week_details": "Week 2",
+    "total_words": 10,
+    "sessions": [
+        {
+            "session_id": "2026-07-08T10:00:00+00:00",
+            "started_at": "2026-07-08T10:00:00+00:00",
+            "completed_at": "2026-07-08T10:28:00+00:00",
+            "completed": true,
+            "word_results": {
+                "country": {
+                    "word": "country",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "through": {
+                    "word": "through",
+                    "attempts": 3,
+                    "hints_used": 1,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 3
+                },
+                "thought": {
+                    "word": "thought",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 2
+                },
+                "laugh": {
+                    "word": "laugh",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "enough": {
+                    "word": "enough",
+                    "attempts": 3,
+                    "hints_used": 1,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 3
+                },
+                "beautiful": {
+                    "word": "beautiful",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "important": {
+                    "word": "important",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "answer": {
+                    "word": "answer",
+                    "attempts": 2,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 2
+                },
+                "clothes": {
+                    "word": "clothes",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                },
+                "busy": {
+                    "word": "busy",
+                    "attempts": 1,
+                    "hints_used": 0,
+                    "answered_correctly": true,
+                    "first_correct_attempt": 1
+                }
+            }
+        },
+        {
+            "session_id": "2026-07-13T02:20:48+00:00",
+            "started_at": "2026-07-13T02:20:48+00:00",
+            "completed_at": null,
+            "completed": false,
+            "word_results": {
+                "country": {
+                    "word": "country",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "through": {
+                    "word": "through",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "thought": {
+                    "word": "thought",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "laugh": {
+                    "word": "laugh",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "enough": {
+                    "word": "enough",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "beautiful": {
+                    "word": "beautiful",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "important": {
+                    "word": "important",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "answer": {
+                    "word": "answer",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "clothes": {
+                    "word": "clothes",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                },
+                "busy": {
+                    "word": "busy",
+                    "attempts": 0,
+                    "hints_used": 0,
+                    "answered_correctly": false,
+                    "first_correct_attempt": null
+                }
+            }
+        }
+    ]
+}
