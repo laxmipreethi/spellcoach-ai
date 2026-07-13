@@ -12,9 +12,10 @@ from services.storage_service import save_weekly_list
 from services.progress_service import save_weekly_progress
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+REPO_ROOT = PROJECT_ROOT.parent
 DATA_DIR = PROJECT_ROOT / "data"
 PROGRESS_DIR = DATA_DIR / "progress"
-FIXTURES_DIR = PROJECT_ROOT / "demo" / "fixtures"
+FIXTURES_DIR = REPO_ROOT / "demo" / "fixtures"
 
 
 DEMO_LISTS = {

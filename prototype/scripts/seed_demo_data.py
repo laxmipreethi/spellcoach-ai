@@ -14,4 +14,4 @@ if __name__ == "__main__":
     print("Demo data seeded successfully.")
     print("Lists: data/Term_1_Week_*.json")
     print("Progress: data/progress/Term_1_Week_*.json")
-    print("PDF fixtures: demo/fixtures/")
+    print("PDF fixtures: ../demo/fixtures/")

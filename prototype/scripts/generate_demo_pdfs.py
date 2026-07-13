@@ -5,7 +5,7 @@ from pathlib import Path
 from fpdf import FPDF
 from fpdf.enums import XPos, YPos
 
-OUTPUT_DIR = Path(__file__).resolve().parent.parent / "demo" / "sample_pdfs"
+OUTPUT_DIR = Path(__file__).resolve().parent.parent.parent / "demo" / "fixtures"
 
 SAMPLE_LISTS = {
     "Term 1 - Week 4.pdf": [

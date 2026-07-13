@@ -1,78 +1,138 @@
-# SpellCoach AI — Architecture
+# Architecture
 
-## Overview
+SpellCoach AI (prototype) is a Streamlit application under `prototype/` with clear layers: UI, services, models, and local storage.
 
-SpellCoach AI is a Streamlit prototype with clear separation of concerns:
+## High-level
+
+```mermaid
+flowchart LR
+    User[Parent or child]
+    UI[Streamlit UI]
+    Svc[Services]
+    Mod[Models]
+    Store[JSON files]
+
+    User --> UI
+    UI --> Svc
+    Svc --> Mod
+    Svc --> Store
+```
+
+`app.py` is an **orchestrator only**. It chooses views and wires session state. Business rules live in `services/`. Presentation lives in `UI/`. Domain objects live in `models/`.
+
+## Layer diagram
 
 ```mermaid
 flowchart TB
-    subgraph ui [UI Layer]
-        APP[app.py orchestrator]
-        AUTH[auth_view]
-        PARENT[parent_dashboard]
-        CHILD[learning_mode / practice_mode]
+    subgraph ui [UI — prototype/UI]
+        welcome[auth_view]
+        dash[parent_dashboard]
+        pdfui[pdf_upload]
+        learn[learning_mode]
+        practise[practice_mode]
     end
 
-    subgraph services [Services Layer]
-        PDF[pdf_service]
-        PROGRESS[progress_service]
-        ANALYTICS[progress_analytics]
-        ERR[error_classifier]
-        FEEDBACK[feedback_service]
-        INSIGHT[parent_insight_service]
-        AI[ai_service static demo content]
+    subgraph svc [Services — prototype/services]
+        authlogic[Demo login via secrets]
+        pdf[pdf_service]
+        storage[storage_service]
+        progress[progress_service]
+        analytics[progress_analytics]
+        insight[parent_insight_service]
+        errors[error_classifier]
+        feedback[feedback_service]
+        hints[hint_service]
+        ai[ai_service static]
+        speech[speech_service]
+        demo[demo_seed]
     end
 
-    subgraph data [Local Data]
-        LISTS[data/*.json]
-        PROG[data/progress/*.json]
+    subgraph mod [Models]
+        weekly[WeeklyList]
+        wprog[WeeklyProgress]
+        wordp[WordProgress]
     end
 
-    APP --> AUTH
-    APP --> PARENT
-    APP --> CHILD
-    PARENT --> PDF
-    PARENT --> ANALYTICS
-    PARENT --> INSIGHT
-    CHILD --> FEEDBACK
-    CHILD --> PROGRESS
-    FEEDBACK --> ERR
-    PROGRESS --> PROG
-    PDF --> LISTS
-    ANALYTICS --> PROG
-    CHILD --> AI
+    subgraph disk [Persistence]
+        datajson[prototype/data]
+        fixtures[demo/fixtures PDFs]
+    end
+
+    welcome --> authlogic
+    dash --> analytics
+    dash --> insight
+    dash --> progress
+    pdfui --> pdf
+    pdf --> storage
+    learn --> ai
+    learn --> speech
+    practise --> feedback
+    practise --> hints
+    practise --> progress
+    feedback --> errors
+    hints --> ai
+    storage --> weekly
+    progress --> wprog
+    progress --> wordp
+    storage --> datajson
+    progress --> datajson
+    demo --> datajson
+    demo --> fixtures
 ```
-
-## Deterministic vs generative
-
-| Deterministic (always local) | Generative (optional, future) |
-|------------------------------|-------------------------------|
-| Spelling validation | AI meanings |
-| Error classification | AI hints level 3 |
-| Scoring and mastery rules | Parent narrative variants |
-| Progress persistence | Encouragement variety at scale |
-| Dashboard insights | |
-
-The demo runs fully on deterministic logic with static fallback content in `ai_service.py`.
 
 ## Domain model
 
-- **WeeklyList** — term, week, words
-- **PracticeSession** — attempts, hints, per-word results
-- **WordProgress** — attempts, hints, correctness
+Everything meaningful should flow through **WeeklyList** rather than ad-hoc CSV/JSON parsing in the UI.
+
+| Model | Responsibility |
+|-------|----------------|
+| `WeeklyList` | Term, week, ordered words |
+| `WordProgress` | Per-word attempts, hints, correctness |
+| `WeeklyProgress` / `PracticeSession` | Sessions and aggregates for a week |
+
+Sample shapes: `sample-data/`. Runtime demo data: `prototype/data/` (seeded, gitignored).
+
+## Deterministic vs advisory
+
+```mermaid
+flowchart TB
+    subgraph decide [Deterministic — decides]
+        V[Validate spelling]
+        E[Classify error type]
+        S[Score session]
+        P[Persist progress]
+        A[Authenticate parent]
+    end
+
+    subgraph advise [Advisory — advises]
+        M[Meaning / tip text]
+        H[Level-3 hint text]
+        C[Encouragement copy]
+        N[Parent narrative text]
+    end
+
+    Input[Child attempt / week data] --> decide
+    decide --> UIOut[UI feedback + charts]
+    advise --> UIOut
+```
+
+Demo advisory text is **static** in `ai_service.py`. Live OpenAI is not required and is not wired into the demo path. See [ai-system-design.md](ai-system-design.md).
 
 ## Demo mode
 
-- Enabled by default (`SPELLCOACH_DEMO_MODE` unset or `true`)
-- Seeds three weekly lists and progress via `services/demo_seed.py`
-- **Reset demo data** in sidebar restores fixtures
+- Default on (`SPELLCOACH_DEMO_MODE` unset or true).
+- Seeds weekly lists + progress via `services/demo_seed.py`.
+- Sidebar **Reset demo data** restores fixtures and clears session.
+- PDF fixtures live in `demo/fixtures/` (repo root).
 
-## Production path
+## Mapping to production
 
-This prototype maps to the approved migration plan:
+| Prototype | Planned production |
+|-----------|--------------------|
+| `UI/` Streamlit | Next.js |
+| `services/` in-process | FastAPI routers / use-cases |
+| JSON files | Supabase Postgres (+ storage for PDFs) |
+| Streamlit secrets demo login | Real auth providers |
+| Static `ai_service` | Optional LLM + same fallbacks |
 
-- **Next.js** — UI
-- **FastAPI** — services layer
-- **Supabase** — auth, Postgres, storage
-
-Business logic in `services/` is designed to port with minimal changes.
+Design rationale: [design-decisions.md](design-decisions.md).

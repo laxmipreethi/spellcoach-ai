@@ -15,7 +15,7 @@ def render_pdf_upload():
         st.markdown("#### Upload spelling list")
         st.caption(
             "Name your PDF like **Term 1 - Week 3.pdf**. "
-            "Sample files are in `demo/fixtures/`."
+            "Sample files are in the repository `demo/fixtures/` folder."
         )
 
         uploaded_file = st.file_uploader(

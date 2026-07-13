@@ -10,7 +10,7 @@ from services.pdf_service import (
     parse_pdf_filename,
 )
 
-FIXTURES_DIR = Path(__file__).resolve().parent.parent / "demo" / "fixtures"
+FIXTURES_DIR = Path(__file__).resolve().parents[2] / "demo" / "fixtures"
 
 
 @pytest.mark.parametrize(

@@ -7,7 +7,8 @@ from pathlib import Path
 from models.word_progress import WordProgress
 from models.weekly_progress import PracticeSession, WeeklyProgress
 
-PROGRESS_DIR = Path("data/progress")
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+PROGRESS_DIR = PROJECT_ROOT / "data" / "progress"
 PROGRESS_DIR.mkdir(parents=True, exist_ok=True)
 
 

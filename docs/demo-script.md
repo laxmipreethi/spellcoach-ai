@@ -1,31 +1,82 @@
-# SpellCoach AI — Demo script
+# Demo script
 
-## Before the demo
+Accurate walkthrough for reviewers (~8 minutes). Paths assume the Streamlit prototype under `prototype/`.
+
+## Before you start
 
 ```bash
+# from repository root
+python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-python scripts/seed_demo_data.py
-streamlit run app.py
+cp prototype/.streamlit/secrets.toml.example prototype/.streamlit/secrets.toml
+./scripts/seed_demo.sh
+./scripts/run_prototype.sh
 ```
 
-Configure parent login in `.streamlit/secrets.toml` (not committed).
+Confirm secrets match the public demo values (see [../demo/credentials.md](../demo/credentials.md)).
 
-## Live flow (~8 minutes)
+Chrome is recommended for text-to-speech.
 
-1. **Welcome screen** — show mascot, tagline, parent/child role cards.
-2. **Parent login** — sign in with configured parent credentials.
-3. **Upload a weekly PDF** — use `demo/fixtures/Term 1 - Week 1.pdf` if you want a live upload moment.
-4. **Confirm extracted words** — review and save.
-5. **Parent dashboard** — select **Term 1 · Week 3**.
-6. **Show trend and words needing practice** — bar charts, amber chips, insight summary.
-7. **Enter Child Mode** — back to welcome → I'm a Child → Week 3 → Practice Mode.
-8. **Deliberate vowel error** — type `beatiful` for *beautiful* or `necesary` for *necessary*.
-9. **Show classified educational feedback** — not generic errors.
-10. **Correct the word** — show rotated encouragement.
-11. **Complete practice** — celebration screen with mastered/keep practising chips.
-12. **Return to parent dashboard** — show updated progress.
-13. **Architecture note** — deterministic validation, scoring, error classification, and insights run in Python; generative AI is optional and not required for the demo.
+---
 
-## Reset during demo
+## Live flow
 
-Use **Reset demo data** in the sidebar (Demo Mode only).
+### 1. Welcome
+
+- Show mascot, tagline, and parent / child path cards.
+- Note **Demo Mode** behaviour (badge / sidebar reset when enabled).
+
+### 2. Parent login
+
+- Choose **I'm a Parent** (or equivalent parent path).
+- Sign in with:
+  - Email: `parent@spellcoach.demo`
+  - Password: `spellcoach123`
+
+### 3. PDF upload (optional live moment)
+
+- Use **Upload weekly list**.
+- Pick `demo/fixtures/Term 1 - Week 1.pdf` (or Week 2–4).
+- Review extracted words and save.
+- If lists are already seeded, you may skip upload and go straight to the dashboard.
+
+### 4. Parent dashboard
+
+- Select **Term 1 · Week 3** (seeded with richer struggle patterns).
+- Show metrics, session/week charts, amber “needs practice” chips, and insight summary.
+- Emphasise: insights and scores are **deterministic Python**, not a live LLM.
+
+### 5. Child path (no login)
+
+- Log out or return to welcome.
+- Choose **I'm a Child**.
+- There is **no access code** in this prototype — practise starts after choosing a list.
+
+### 6. Practice Mode — educational error
+
+- Select Week 3 (or a list containing *beautiful* / *necessary*).
+- Switch to **Practice Mode**.
+- Deliberately misspell, e.g. `beatiful` for *beautiful*, or `necesary` for *necessary*.
+- Show classified educational feedback (not a generic “wrong”).
+
+### 7. Correct and complete
+
+- Enter the correct spelling.
+- Show encouragement / success feedback.
+- Finish the list to reach the completion screen (score + mastered / keep practising chips).
+
+### 8. Parent follow-up
+
+- Return to parent dashboard and show updated progress for that week.
+
+### 9. Architecture close
+
+One sentence for reviewers:
+
+> Deterministic code validates spelling, classifies errors, scores sessions, and stores progress. Educational meanings/tips in the demo are static content in `ai_service.py`. OpenAI is available as a future client dependency, not the current demo path.
+
+---
+
+## Reset mid-demo
+
+Sidebar → **Reset demo data** (Demo Mode only), or re-run `./scripts/seed_demo.sh`.

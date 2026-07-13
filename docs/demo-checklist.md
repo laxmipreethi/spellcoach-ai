@@ -1,33 +1,34 @@
-# SpellCoach AI — Five-minute demo checklist
+# Five-minute demo checklist
 
-- [ ] `python scripts/seed_demo_data.py` completed
-- [ ] `streamlit run app.py` running without errors
-- [ ] Parent login works (secrets configured locally)
-- [ ] Welcome screen: no sidebar, role cards visible
-- [ ] Parent dashboard: no raw `</div>` text
-- [ ] Word chips show separately (not concatenated)
-- [ ] Progress charts render (sessions + weeks)
-- [ ] Child practice: educational error on vowel mistake
-- [ ] Child practice: completion screen shows score + chips
-- [ ] Demo Mode badge visible
-- [ ] Reset demo data button works
-- [ ] PDF upload tested with `demo/fixtures/Term 1 - Week 3.pdf`
-- [ ] Browser: Chrome recommended for text-to-speech
-- [ ] `pytest tests/` passes
+- [ ] `pip install -r requirements.txt` completed
+- [ ] `prototype/.streamlit/secrets.toml` present (from example)
+- [ ] `./scripts/seed_demo.sh` completed
+- [ ] `./scripts/run_prototype.sh` (or `cd prototype && streamlit run app.py`) running
+- [ ] Parent login works (`parent@spellcoach.demo` / `spellcoach123`)
+- [ ] Welcome screen: parent and child paths visible
+- [ ] Child path: **no** access code required
+- [ ] Parent dashboard loads; charts and word chips render
+- [ ] Practice: misspell a word → educational error feedback
+- [ ] Practice: correct spelling → success feedback
+- [ ] Completion screen shows score / chips
+- [ ] Demo Mode reset button works (or seed script restores data)
+- [ ] Optional: PDF upload with `demo/fixtures/Term 1 - Week 3.pdf`
+- [ ] Chrome recommended for speech
+- [ ] `cd prototype && pytest tests/` passes
 
 ## Quick paths
 
 | Goal | Action |
 |------|--------|
-| Parent metrics | Login → Week 3 dashboard |
-| Error feedback | Child → Week 3 → Practice → misspell a word |
-| Live upload | Parent → Upload weekly list → pick fixture PDF |
+| Parent metrics | Login → Term 1 · Week 3 |
+| Error feedback | Child → Week 3 → Practice → misspell |
+| Live upload | Parent → Upload → fixture PDF |
 
 ## If something breaks
 
 | Issue | Fix |
 |-------|-----|
-| Empty lists | Run seed script or click Reset demo data |
-| Login fails | Check `.streamlit/secrets.toml` |
-| Missing PDFs | `python scripts/seed_demo_data.py` |
+| Empty lists | `./scripts/seed_demo.sh` or Reset demo data |
+| Login fails | Copy `secrets.toml.example` → `secrets.toml` |
+| Missing PDFs | Re-run seed (regenerates fixtures) |
 | No speech | Use Chrome; check volume |

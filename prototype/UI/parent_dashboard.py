@@ -33,7 +33,7 @@ def render_parent_dashboard():
         render_empty_state(
             "📚",
             "No spelling lists yet",
-            "Upload this week's PDF to get started — sample files are in demo/fixtures/.",
+            "Upload this week's PDF to get started — sample files are in ../demo/fixtures/.",
         )
         render_pdf_upload()
         return

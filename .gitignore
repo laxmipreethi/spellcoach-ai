@@ -28,7 +28,7 @@ build/
 # Streamlit secrets (use secrets.toml.example)
 **/.streamlit/secrets.toml
 
-# Runtime / generated data (seed regenerates)
+# Runtime / generated data inside the prototype (seed regenerates)
 prototype/data/*.json
 prototype/data/progress/*.json
 !prototype/data/.gitkeep
@@ -38,5 +38,5 @@ prototype/data/progress/*.json
 uploads/
 **/uploads/
 
-# Node (future)
+# Node (future production frontend)
 node_modules/
