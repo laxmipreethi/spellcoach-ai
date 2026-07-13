@@ -59,8 +59,10 @@ SpellCoach AI makes practice more engaging for children while giving parents cle
 | Local progress persistence | JSON under `prototype/data/` |
 | Parent dashboard | Scores, word chips, session/week charts, insight summary |
 | Demo mode + seed / reset | Auto-seed on empty data; sidebar reset |
-| Browser text-to-speech | Via `speech_service` + Web Speech API (Chrome recommended) |
+| Browser text-to-speech | Prototype uses the browser’s native **Web Speech API** via `speech_service` (Chrome recommended) |
 | Automated tests | pytest under `prototype/tests/` |
+
+> **Speech note:** The current prototype uses the browser’s native Web Speech API for pronunciation. A production version could integrate a cloud-based neural Text-to-Speech service (such as Azure AI Speech or OpenAI TTS) to provide higher-quality voices, consistent pronunciation, and improved cross-browser reliability.
 
 ### Demo / Prototype
 
@@ -84,6 +86,7 @@ SpellCoach AI makes practice more engaging for children while giving parents cle
 | Next.js + FastAPI production UI/API | Migrate off Streamlit |
 | Richer cross-term analytics | Beyond current dashboard summaries |
 | Cloud storage & proper child privacy controls | Not present in this prototype |
+| Cloud neural TTS (e.g. Azure AI Speech / OpenAI TTS) | Replace browser Web Speech API for higher-quality, consistent voices |
 
 ---
 
