@@ -31,7 +31,7 @@ Future directions (not claimed as done): adaptive learning, live AI-generated hi
 
 ## Problem
 
-Parents receive weekly spelling lists from school. Children often practise from paper. It is hard for parents to see:
+Parents receive weekly spelling lists from school/Tuitions. Children often practise from paper. It is hard for parents to see:
 
 - which words are mastered
 - where mistakes occur
